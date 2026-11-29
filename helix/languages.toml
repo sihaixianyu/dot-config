@@ -3,7 +3,6 @@
 name = "cpp"
 indent = { tab-width = 4, unit = "    " }
 
-# CMake
 [[language]]
 name = "cmake"
 language-servers = ["neocmakelsp"]
@@ -32,28 +31,6 @@ language-servers = [
   ] },
 ]
 
-# Bash
-[[language]]
-name = "bash"
-indent = { tab-width = 4, unit = "    " }
-
-# JSON
-[[language]]
-name = "json"
-indent = { tab-width = 2, unit = "    " }
-
-# TOML
-[[language]]
-name = "toml"
-indent = { tab-width = 4, unit = "    " }
-language-servers = ["taplo"]
-formatter = { command = "taplo", args = ["fmt", "-"] }
-
-# LSP
-[language-server.tsc]
-command = "tsc"
-args = ["--lsp", "--stdio"]
-
 [language-server.pyright]
 command = "pyright-langserver"
 args = ["--stdio"]
@@ -70,3 +47,30 @@ language-servers = ["tsc"]
 [[language]]
 name = "tsx"
 language-servers = ["tsc"]
+
+[language-server.tsc]
+command = "tsc"
+args = ["--lsp", "--stdio"]
+config.typescript.inlayHints.enumMemberValues.enabled = true
+config.typescript.inlayHints.functionLikeReturnTypes.enabled = true
+config.typescript.inlayHints.parameterNames.enabled = "all"
+config.typescript.inlayHints.parameterTypes.enabled = true
+config.typescript.inlayHints.propertyDeclarationTypes.enabled = true
+config.typescript.inlayHints.variableTypes.enabled = true
+
+# Bash
+[[language]]
+name = "bash"
+indent = { tab-width = 4, unit = "    " }
+
+# JSON
+[[language]]
+name = "json"
+indent = { tab-width = 2, unit = "    " }
+
+# TOML
+[[language]]
+name = "toml"
+indent = { tab-width = 4, unit = "    " }
+language-servers = ["taplo"]
+formatter = { command = "taplo", args = ["fmt", "-"] }
