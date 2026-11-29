@@ -12,13 +12,13 @@
   // Theme
   "theme": {
     "mode": "system",
-    "light": "Dawnfox - blurred",
-    "dark": "Duskfox - blurred",
+    "light": "Solarized Light",
+    "dark": "Solarized Dark",
   },
   "icon_theme": {
     "mode": "system",
-    "light": "Material Icon Theme",
-    "dark": "Material Icon Theme",
+    "light": "Light Charmed Icons",
+    "dark": "Base Charmed Icons",
   },
   // Editor
   "buffer_font_family": "JetBrainsMono Nerd Font",
@@ -42,10 +42,10 @@
   // Agent
   "agent": {
     "default_model": {
-      "provider": "google",
-      "model": "gemini-3.8-flash",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
       "enable_thinking": true,
-      "effort": "medium",
+      "effort": "high"
     },
   },
   // Languages
