@@ -9,11 +9,15 @@
     "show": "always",
     "max_width_columns": 120,
   },
+  "markdown_preview": {
+    "limit_content_width": true,
+    "max_width": 1000,
+  },
   // Theme
   "theme": {
     "mode": "system",
     "light": "Solarized Light",
-    "dark": "Solarized Dark",
+    "dark": "Fleet Dark",
   },
   "icon_theme": {
     "mode": "system",
@@ -45,7 +49,7 @@
       "provider": "deepseek",
       "model": "deepseek-flash",
       "enable_thinking": true,
-      "effort": "high"
+      "effort": "high",
     },
   },
   // Languages

@@ -11,15 +11,10 @@ My `~/.config` — themes are tuned for transparent, low-saturation backgrounds.
 | `sheldon/plugins.toml` | [sheldon](https://github.com/rossmacarthur/sheldon) | zsh plugin manager |
 | `starship.toml` | [Starship](https://starship.rs) | prompt format, palette |
 
-## Shared theme
+## Themes
 
-`fleet_transparent` is the common theme, kept in sync between Helix and leaf:
-
-- `helix/themes/fleet_transparent.toml`
-- `leaf/themes/fleet_transparent.toml`
-
-Both pair with a translucent terminal, so panel and selection backgrounds are
-deliberately semi-transparent rather than solid.
+- Helix uses [`fleet_transparent`](helix/themes/fleet_transparent.toml).
+- Leaf uses [`Dracula`](leaf/themes/dracula.toml) with transparent panels.
 
 ## Not tracked
 
