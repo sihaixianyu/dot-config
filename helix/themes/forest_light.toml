@@ -11,13 +11,6 @@ inherits = "everforest_light"
 
 # Gutter
 "ui.linenr" = { fg = "grey0" }
-"ui.linenr.normal" = { fg = "#A8C7A0", modifiers = ["bold"] }
-"ui.linenr.insert" = { fg = "#82AAFF", modifiers = ["bold"] }
-"ui.linenr.select" = { fg = "#FFCB6B", modifiers = ["bold"] }
 
-# Blame
-"ui.virtual.inline-blame" = { fg = "#6f7d70" }
-
-# Popup
+# Background
 "ui.background" = { fg = "#708089", bg = "bg0" }
-"ui.popup.border" = { fg = "#708089" }

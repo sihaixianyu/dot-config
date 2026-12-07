@@ -17,17 +17,11 @@ inherits = "onedark"
 
 # Popup
 "ui.popup" = { fg = "white", bg = "default" }
-"ui.popup.explorer" = { fg = "white", bg = "default" }
-"ui.popup.border" = { fg = "white", bg = "default" }
 
 # Gutter
 "ui.linenr" = { fg = "#7f8b99" }
-"ui.linenr.normal" = { fg = "#A8C7A0", modifiers = ["bold"] }
-"ui.linenr.insert" = { fg = "#82AAFF", modifiers = ["bold"] }
-"ui.linenr.select" = { fg = "#FFCB6B", modifiers = ["bold"] }
 
 # Virtual
-"ui.virtual.inline-blame" = { fg = "#8b96a8" }
 "ui.virtual.inlay-hint" = { fg = "#9aa5b5" }
 
 # Markup
