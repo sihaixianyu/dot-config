@@ -63,6 +63,11 @@ args = ["server"]
 name = "bash"
 indent = { tab-width = 4, unit = "    " }
 
+# Git
+[[language]]
+name = "git-commit"
+rulers = []
+
 # JSON
 [[language]]
 name = "json"

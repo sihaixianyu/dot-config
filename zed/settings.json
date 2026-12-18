@@ -41,7 +41,6 @@
   },
   // Git
   "diff_view_style": "unified",
-  "word_diff_enabled": false,
   "git": {
     "hunk_style": "staged_hollow",
     "file_diff": {

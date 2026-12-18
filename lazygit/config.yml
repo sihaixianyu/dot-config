@@ -1,24 +1,34 @@
 # Lazygit configuration
-# Catppuccin Mocha (mauve accent) with the terminal's transparent background.
-# Source: https://github.com/catppuccin/lazygit/blob/main/themes/mocha/mauve.yml
+# Official Catppuccin Mocha themes:
+# - lazygit: https://github.com/catppuccin/lazygit/blob/main/themes/mocha/mauve.yml
+# - delta:   https://github.com/catppuccin/delta/blob/main/catppuccin.gitconfig
 
 promptToReturnFromSubprocess: false
 
 git:
   diffRenderers:
-    - command: >-
-        delta --dark --paging=never --syntax-theme='Catppuccin Mocha'
-        --width=variable --keep-plus-minus-markers --line-numbers
-        --file-style='bold #cba6f7' --file-decoration-style=none
-        --hunk-header-style='line-number #89b4fa' --hunk-header-decoration-style=none
-        --minus-style='#f38ba8 normal' --minus-emph-style='bold #f38ba8 #492f40'
-        --plus-style='#a6e3a1 normal' --plus-emph-style='bold #a6e3a1 #304337'
+    - type: stdinFilter
+      command: >-
+        delta --dark --paging=never --line-numbers --width=variable --keep-plus-minus-markers
+        --syntax-theme='Catppuccin Mocha'
+        --commit-decoration-style='#6c7086 bold box ul'
+        --file-style='#cdd6f4' --file-decoration-style='#6c7086'
+        --hunk-header-decoration-style='#6c7086 box ul'
+        --hunk-header-file-style=bold
+        --hunk-header-line-number-style='bold #a6adc8'
+        --hunk-header-style='file line-number syntax'
+        --line-numbers-left-style='#6c7086' --line-numbers-right-style='#6c7086'
+        --line-numbers-zero-style='#6c7086'
+        --line-numbers-minus-style='bold #f38ba8' --line-numbers-plus-style='bold #a6e3a1'
+        --minus-style='syntax #493447' --minus-emph-style='bold syntax #694559'
+        --plus-style='syntax #394545' --plus-emph-style='bold syntax #4e6356'
+        --map-styles='bold purple => syntax #5b4e74, bold blue => syntax #445375, bold cyan => syntax #446170, bold yellow => syntax #6b635b'
 
 os:
   editInTerminal: true
-  edit: 'hx -- {{filename}}'
-  editAtLine: 'hx -- {{filename}}:{{line}}'
-  openDirInEditor: 'hx -- {{dir}}'
+  edit: 'env IN_LAZYGIT=1 hx -- {{filename}}'
+  editAtLine: 'env IN_LAZYGIT=1 hx -- {{filename}}:{{line}}'
+  openDirInEditor: 'env IN_LAZYGIT=1 hx -- {{dir}}'
 
 gui:
   theme:

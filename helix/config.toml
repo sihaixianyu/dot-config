@@ -67,7 +67,7 @@ C-m = [
 C-e = [
   ":sh rm -f /tmp/helix-yazi-chooser",
   ":set mouse false",
-  ':insert-output { p=$(echo "%{buffer_name}" | sed "s|^~|$HOME|"); [ -e "$p" ] || p="."; yazi "$p" --chooser-file=/tmp/helix-yazi-chooser; printf "\033[?1049h\033[?2004h\033[?1004h"; } </dev/tty >/dev/tty 2>/dev/tty',
+  ':insert-output { if [ -z "$YAZI_LEVEL" ]; then p=$(echo "%{buffer_name}" | sed "s|^~|$HOME|"); [ -e "$p" ] || p="."; IN_HELIX=1 yazi "$p" --chooser-file=/tmp/helix-yazi-chooser; printf "\033[?1049h\033[?2004h\033[?1004h"; fi; } </dev/tty >/dev/tty 2>/dev/tty',
   ":set mouse true",
   ":redraw",
   ":open %sh{cat /tmp/helix-yazi-chooser 2>/dev/null}",
@@ -77,7 +77,7 @@ C-g = [
   ":write-all",
   ":sh rm -f /tmp/helix-lazygit-chooser",
   ":set mouse false",
-  ':insert-output { tty_state=$(stty -g) && stty sane; sh -c "GIT_EDITOR=hx lazygit --override-config-file $HOME/.config/helix/lazygit.yml 2>/dev/tty" 2>/dev/null; stty "$tty_state"; printf "\033[?1049h\033[?2004h\033[?1004h"; } </dev/tty >/dev/tty 2>/dev/tty',
+  ':insert-output { if [ -z "$IN_LAZYGIT" ]; then tty_state=$(stty -g) && stty sane; sh -c "IN_HELIX=1 GIT_EDITOR=\"env IN_LAZYGIT=1 hx\" lazygit --override-config-file $HOME/.config/helix/lazygit.yml 2>/dev/tty" 2>/dev/null; stty "$tty_state"; printf "\033[?1049h\033[?2004h\033[?1004h"; fi; } </dev/tty >/dev/tty 2>/dev/tty',
   ":set mouse true",
   ":redraw",
   ":reload-all",
