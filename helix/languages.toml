@@ -42,7 +42,7 @@ config.typescript.inlayHints.variableTypes.enabled = true
 name = "python"
 indent = { tab-width = 4, unit = "    " }
 language-servers = [
-  "pyright",
+  "ty",
   { name = "ruff", only-features = [
     "diagnostics",
     "code-action",
@@ -50,9 +50,9 @@ language-servers = [
   ] },
 ]
 
-[language-server.pyright]
-command = "pyright-langserver"
-args = ["--stdio"]
+[language-server.ty]
+command = "ty"
+args = ["server"]
 
 [language-server.ruff]
 command = "ruff"

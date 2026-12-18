@@ -1,0 +1,6 @@
+# Lazygit override config used when launched from Helix (C-g).
+# Pressing `e` / `E` exits lazygit and opens the file in the outer Helix instance.
+os:
+  editInTerminal: false
+  edit: 'printf "%s" {{filename}} > /tmp/helix-lazygit-chooser; kill -TERM $PPID'
+  editAtLine: 'printf "%s:%s" {{filename}} {{line}} > /tmp/helix-lazygit-chooser; kill -TERM $PPID'

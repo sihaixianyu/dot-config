@@ -1,0 +1,51 @@
+# Lazygit configuration
+# Catppuccin Mocha (mauve accent) with the terminal's transparent background.
+# Source: https://github.com/catppuccin/lazygit/blob/main/themes/mocha/mauve.yml
+
+promptToReturnFromSubprocess: false
+
+git:
+  diffRenderers:
+    - command: >-
+        delta --dark --paging=never --syntax-theme='Catppuccin Mocha'
+        --width=variable --keep-plus-minus-markers --line-numbers
+        --file-style='bold #cba6f7' --file-decoration-style=none
+        --hunk-header-style='line-number #89b4fa' --hunk-header-decoration-style=none
+        --minus-style='#f38ba8 normal' --minus-emph-style='bold #f38ba8 #492f40'
+        --plus-style='#a6e3a1 normal' --plus-emph-style='bold #a6e3a1 #304337'
+
+os:
+  editInTerminal: true
+  edit: 'hx -- {{filename}}'
+  editAtLine: 'hx -- {{filename}}:{{line}}'
+  openDirInEditor: 'hx -- {{dir}}'
+
+gui:
+  theme:
+    activeBorderColor:
+      - '#cba6f7'
+      - bold
+    inactiveBorderColor:
+      - '#a6adc8'
+    searchingActiveBorderColor:
+      - '#f9e2af'
+    optionsTextColor:
+      - '#89b4fa'
+    selectedLineBgColor:
+      - '#313244'
+    inactiveViewSelectedLineBgColor:
+      - '#6c7086'
+    cherryPickedCommitFgColor:
+      - '#cba6f7'
+    cherryPickedCommitBgColor:
+      - '#45475a'
+    markedBaseCommitFgColor:
+      - '#89b4fa'
+    markedBaseCommitBgColor:
+      - '#f9e2af'
+    unstagedChangesColor:
+      - '#f38ba8'
+    defaultFgColor:
+      - '#cdd6f4'
+    authorColors:
+      '*': '#b4befe'

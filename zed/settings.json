@@ -1,0 +1,82 @@
+{
+  // General
+  "format_on_save": "on",
+  "project_panel": {
+    "dock": "left",
+  },
+  "minimap": {
+    "show": "always",
+    "max_width_columns": 120,
+  },
+  "markdown_preview": {
+    "max_width": 1000,
+  },
+  // Theme
+  "theme": {
+    "light": "Solarized Light",
+    "dark": "Tokyo Night Storm",
+  },
+  "icon_theme": {
+    "mode": "system",
+    "light": "Light Charmed Icons",
+    "dark": "Base Charmed Icons",
+  },
+  // Editor
+  "buffer_font_family": "JetBrainsMono Nerd Font",
+  "buffer_font_size": 14,
+  "buffer_line_height": {
+    "custom": 1.5,
+  },
+  "helix_mode": true,
+  "relative_line_numbers": "enabled",
+  "wrap_guides": [120],
+  "code_lens": "on",
+  "inlay_hints": {
+    "enabled": true,
+  },
+  // Terminal
+  "terminal": {
+    "font_family": "JetBrainsMono Nerd Font",
+    "font_size": 12,
+  },
+  // Git
+  "diff_view_style": "unified",
+  "word_diff_enabled": false,
+  "git": {
+    "hunk_style": "staged_hollow",
+    "file_diff": {
+      "show_full_file": true,
+    },
+    "inline_blame": {
+      "enabled": true,
+    },
+  },
+  "git_panel": {
+    "entry_primary_click_action": "file_diff",
+    "diff_stats": true,
+    "status_style": "icon",
+  },
+  // Agent
+  "agent": {
+    "commit_message_model": {
+      "provider": "google",
+      "model": "gemini-4-hydrogen",
+      "enable_thinking": false,
+    },
+    "default_model": {
+      "provider": "google",
+      "model": "gemini-4-hydrogen",
+      "enable_thinking": true,
+      "effort": "high",
+    },
+  },
+  // Languages
+  "languages": {
+    "C": {
+      "language_servers": ["clice", "!clangd", "..."],
+    },
+    "C++": {
+      "language_servers": ["clice", "!clangd", "..."],
+    },
+  },
+}
