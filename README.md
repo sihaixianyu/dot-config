@@ -16,9 +16,9 @@ My `~/.config` — themes are tuned for transparent, low-saturation backgrounds.
 ## Themes
 
 - Helix uses [`fleet_transparent`](helix/themes/fleet_transparent.toml).
-- Leaf uses [`Catppuccin Mocha`](leaf/themes/catppuccin-mocha.toml) with transparent panels.
-- Lazygit uses Catppuccin Mocha (mauve) with the terminal's transparent background.
-- Yazi uses Catppuccin Mocha (mauve) with the terminal's transparent background.
+- Leaf uses [`fleet_transparent`](leaf/themes/fleet_transparent.toml) with transparent panels.
+- Lazygit uses `fleet_transparent` (aligned with Helix) with the terminal's transparent background.
+- Yazi uses `fleet_transparent` (aligned with Helix) with the terminal's transparent background.
 
 ## Not tracked
 
