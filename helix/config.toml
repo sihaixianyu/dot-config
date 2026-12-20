@@ -78,7 +78,7 @@ C-g = [
   ":write-all",
   ":sh rm -f /tmp/helix-lazygit-chooser",
   ":set mouse false",
-  ':insert-output { if [ -z "$IN_LAZYGIT" ]; then tty_state=$(stty -g) && stty sane; sh -c "IN_HELIX=1 GIT_EDITOR=\"env IN_LAZYGIT=1 hx\" lazygit --override-config-file $HOME/.config/helix/lazygit.yml 2>/dev/tty" 2>/dev/null; stty "$tty_state"; printf "\033[?1049h\033[?2004h\033[?1004h"; fi; } </dev/tty >/dev/tty 2>/dev/tty',
+  ':insert-output { if [ -z "$IN_LAZYGIT" ]; then tty_state=$(stty -g); IN_HELIX=1 GIT_EDITOR="env IN_LAZYGIT=1 hx" lazygit --override-config-file "$HOME/.config/helix/lazygit.yml"; stty "$tty_state"; printf "\033[?9001l\033[?2026l\033[?1049h\033[?2004h\033[?1004h"; fi; } </dev/tty >/dev/tty 2>/dev/tty',
   ":set mouse true",
   ":redraw",
   ":reload-all",

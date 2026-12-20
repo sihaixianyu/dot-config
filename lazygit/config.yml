@@ -9,7 +9,7 @@ git:
   diffRenderers:
     - type: stdinFilter
       command: >-
-        delta --dark --paging=never --syntax-theme='fleet_transparent'
+        delta --dark --paging=never --syntax-theme='TwoDark'
         --width={{width}} --keep-plus-minus-markers --line-numbers
         --line-numbers-left-style='#7f8b99' --line-numbers-right-style='#7f8b99'
         --line-numbers-zero-style='#9aa5b4'

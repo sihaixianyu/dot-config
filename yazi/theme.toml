@@ -6,7 +6,7 @@
 overall = {}
 
 [mgr]
-syntect_theme = "/Users/bytedance/.config/yazi/themes/fleet_transparent.tmTheme"
+syntect_theme = "~/.config/yazi/themes/fleet_transparent.tmTheme"
 cwd = { fg = "#82d2ce", bold = true }
 
 # Find
