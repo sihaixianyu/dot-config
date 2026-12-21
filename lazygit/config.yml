@@ -1,7 +1,5 @@
 # Lazygit configuration
-# Fleet Dark / fleet_transparent palette aligned with:
-# - ~/.config/helix/themes/fleet_transparent.toml
-# - ~/.config/leaf/themes/fleet_transparent.toml
+# Tokyo Night palette (UI) + custom git-delta diff renderer
 
 promptToReturnFromSubprocess: false
 
@@ -17,8 +15,8 @@ git:
         --file-style='bold #87c3ff' --file-decoration-style='#7f8b99'
         --hunk-header-style='line-number syntax' --hunk-header-line-number-style='bold #82d2ce'
         --hunk-header-decoration-style='#7f8b99'
-        --minus-style='syntax #59313d' --minus-emph-style='bold syntax #2d1118'
-        --plus-style='syntax #2d4f44' --plus-emph-style='bold syntax #0f2922'
+        --minus-style='syntax #331720' --minus-emph-style='bold syntax #6b2335'
+        --plus-style='syntax #122b24' --plus-emph-style='bold syntax #1f5746'
 
 os:
   editInTerminal: true
@@ -30,74 +28,74 @@ gui:
   nerdFontsVersion: '3'
   customIcons:
     filenames:
-      '.gitignore': { icon: '', color: '#ffcb6b' }
-      'Dockerfile': { icon: '󰡨', color: '#82d2ce' }
-      'Makefile':   { icon: '', color: '#ffcb6b' }
-      'README.md':  { icon: '󰂺', color: '#82d2ce' }
+      '.gitignore': { icon: '', color: '#e0af68' }
+      'Dockerfile': { icon: '󰡨', color: '#7dcfff' }
+      'Makefile':   { icon: '', color: '#e0af68' }
+      'README.md':  { icon: '󰂺', color: '#7dcfff' }
     extensions:
-      '.toml': { icon: '', color: '#ffcb6b' }
-      '.yaml': { icon: '', color: '#e394dc' }
-      '.yml':  { icon: '', color: '#e394dc' }
-      '.json': { icon: '', color: '#ffcb6b' }
-      '.md':   { icon: '', color: '#82d2ce' }
-      '.txt':  { icon: '󰈙', color: '#d8dee9' }
-      '.log':  { icon: '', color: '#9aa5b4' }
-      '.sh':   { icon: '', color: '#a8c7a0' }
-      '.zsh':  { icon: '', color: '#a8c7a0' }
-      '.bash': { icon: '', color: '#a8c7a0' }
-      '.lua':  { icon: '', color: '#82aaff' }
-      '.py':   { icon: '', color: '#ffcb6b' }
-      '.rs':   { icon: '', color: '#ebc88d' }
-      '.go':   { icon: '', color: '#82d2ce' }
-      '.js':   { icon: '', color: '#ffcb6b' }
-      '.jsx':  { icon: '', color: '#82d2ce' }
-      '.ts':   { icon: '', color: '#82aaff' }
-      '.tsx':  { icon: '', color: '#82d2ce' }
-      '.c':    { icon: '', color: '#82aaff' }
-      '.h':    { icon: '', color: '#af9cff' }
-      '.cpp':  { icon: '', color: '#82aaff' }
-      '.hpp':  { icon: '', color: '#af9cff' }
-      '.html': { icon: '', color: '#ebc88d' }
-      '.css':  { icon: '', color: '#82aaff' }
-      '.sql':  { icon: '', color: '#82d2ce' }
-      '.xml':  { icon: '󰗀', color: '#ebc88d' }
-      '.png':  { icon: '', color: '#e394dc' }
-      '.jpg':  { icon: '', color: '#e394dc' }
-      '.jpeg': { icon: '', color: '#e394dc' }
-      '.svg':  { icon: '󰜡', color: '#ffcb6b' }
-      '.pdf':  { icon: '', color: '#ff6b7f' }
-      '.zip':  { icon: '', color: '#e394dc' }
-      '.tar':  { icon: '', color: '#e394dc' }
-      '.gz':   { icon: '', color: '#e394dc' }
+      '.toml': { icon: '', color: '#e0af68' }
+      '.yaml': { icon: '', color: '#bb9af7' }
+      '.yml':  { icon: '', color: '#bb9af7' }
+      '.json': { icon: '', color: '#e0af68' }
+      '.md':   { icon: '', color: '#7dcfff' }
+      '.txt':  { icon: '󰈙', color: '#c0caf5' }
+      '.log':  { icon: '', color: '#565f89' }
+      '.sh':   { icon: '', color: '#9ece6a' }
+      '.zsh':  { icon: '', color: '#9ece6a' }
+      '.bash': { icon: '', color: '#9ece6a' }
+      '.lua':  { icon: '', color: '#7aa2f7' }
+      '.py':   { icon: '', color: '#e0af68' }
+      '.rs':   { icon: '', color: '#ff9e64' }
+      '.go':   { icon: '', color: '#7dcfff' }
+      '.js':   { icon: '', color: '#e0af68' }
+      '.jsx':  { icon: '', color: '#7dcfff' }
+      '.ts':   { icon: '', color: '#7aa2f7' }
+      '.tsx':  { icon: '', color: '#7dcfff' }
+      '.c':    { icon: '', color: '#7aa2f7' }
+      '.h':    { icon: '', color: '#bb9af7' }
+      '.cpp':  { icon: '', color: '#7aa2f7' }
+      '.hpp':  { icon: '', color: '#bb9af7' }
+      '.html': { icon: '', color: '#ff9e64' }
+      '.css':  { icon: '', color: '#7aa2f7' }
+      '.sql':  { icon: '', color: '#7dcfff' }
+      '.xml':  { icon: '󰗀', color: '#ff9e64' }
+      '.png':  { icon: '', color: '#bb9af7' }
+      '.jpg':  { icon: '', color: '#bb9af7' }
+      '.jpeg': { icon: '', color: '#bb9af7' }
+      '.svg':  { icon: '󰜡', color: '#e0af68' }
+      '.pdf':  { icon: '', color: '#f7768e' }
+      '.zip':  { icon: '', color: '#bb9af7' }
+      '.tar':  { icon: '', color: '#bb9af7' }
+      '.gz':   { icon: '', color: '#bb9af7' }
   theme:
     activeBorderColor:
-      - '#87c3ff'
+      - '#7aa2f7'
       - bold
     inactiveBorderColor:
-      - '#7f8b99'
+      - '#565f89'
     searchingActiveBorderColor:
-      - '#ffcb6b'
+      - '#e0af68'
       - bold
     optionsTextColor:
-      - '#82d2ce'
+      - '#7dcfff'
     selectedLineFgColor:
       - '#ffffff'
       - bold
     selectedLineBgColor:
-      - '#446a92'
+      - '#33467c'
     inactiveViewSelectedLineBgColor:
-      - '#324256'
+      - '#292e42'
     cherryPickedCommitFgColor:
-      - '#202124'
+      - '#1a1b26'
     cherryPickedCommitBgColor:
-      - '#e394dc'
+      - '#bb9af7'
     markedBaseCommitFgColor:
-      - '#202124'
+      - '#1a1b26'
     markedBaseCommitBgColor:
-      - '#ffcb6b'
+      - '#e0af68'
     unstagedChangesColor:
-      - '#e07b85'
+      - '#f7768e'
     defaultFgColor:
-      - '#e0e0e0'
+      - '#c0caf5'
     authorColors:
-      '*': '#a8c7a0'
+      '*': '#9ece6a'

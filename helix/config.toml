@@ -65,12 +65,12 @@ C-m = [
 ]
 
 C-e = [
-  ":sh rm -f /tmp/helix-yazi-chooser",
   ":set mouse false",
-  ':insert-output { if [ -z "$YAZI_LEVEL" ]; then p=$(echo "%{buffer_name}" | sed "s|^~|$HOME|"); [ -e "$p" ] || p="."; IN_HELIX=1 yazi "$p" --chooser-file=/tmp/helix-yazi-chooser; printf "\033[?1049h\033[?2004h\033[?1004h"; fi; } </dev/tty >/dev/tty 2>/dev/tty',
+  ':insert-output { rm -f /tmp/hx-yazi /tmp/hx-cwd; p=$(echo "%{buffer_name}" | sed "s|^~|$HOME|"); [ -z "$YAZI_LEVEL" ] && { IN_HELIX=1 yazi "$([ -e "$p" ] && echo "$p" || echo .)" --chooser-file=/tmp/hx-yazi --cwd-file=/tmp/hx-cwd; printf "\033[?9001l\033[?2026l\033[?1049h\033[?2004h\033[?1004h"; }; d=$(cat /tmp/hx-yazi 2>/dev/null); [ -d "$d" ] || d=$(cat /tmp/hx-cwd 2>/dev/null); [ -d "$d" ] && git -C "$d" rev-parse --show-toplevel > /tmp/hx-cwd 2>/dev/null || pwd > /tmp/hx-cwd; [ -s /tmp/hx-yazi ] || ! [ -e "$p" ] || case "$p" in /*) echo "$p";; *) echo "$PWD/$p";; esac > /tmp/hx-yazi; } </dev/tty >/dev/tty 2>/dev/tty',
   ":set mouse true",
   ":redraw",
-  ':open %sh{ if [ -s /tmp/helix-yazi-chooser ]; then cat /tmp/helix-yazi-chooser; else p=$(echo "%{buffer_name}" | sed "s|^~|$HOME|"); [ -e "$p" ] && echo "$p"; fi }',
+  ':cd "%sh{cat /tmp/hx-cwd}"',
+  ':open %sh{cat /tmp/hx-yazi 2>/dev/null}',
   ':echo ""',
 ]
 

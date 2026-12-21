@@ -1,4 +1,7 @@
 # Lazygit override config used when launched from Helix (C-g).
+# Avoid waiting for an initialization prompt while Helix owns the terminal.
+notARepository: quit
+
 # Pressing `e` / `E` exits lazygit and opens the file in the outer Helix instance.
 os:
   editInTerminal: true
