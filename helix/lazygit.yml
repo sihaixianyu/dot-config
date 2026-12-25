@@ -5,5 +5,5 @@ notARepository: quit
 # Pressing `e` / `E` exits lazygit and opens the file in the outer Helix instance.
 os:
   editInTerminal: true
-  edit: 'printf "%s" {{filename}} > /tmp/helix-lazygit-chooser; kill -TERM $PPID'
-  editAtLine: 'printf "%s:%s" {{filename}} {{line}} > /tmp/helix-lazygit-chooser; kill -TERM $PPID'
+  edit: 'printf "%s" {{filename}} > "$HX_CHOOSER" && kill -TERM "$PPID"'
+  editAtLine: 'printf "%s:%s" {{filename}} {{line}} > "$HX_CHOOSER" && kill -TERM "$PPID"'
