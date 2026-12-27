@@ -71,7 +71,7 @@ rulers = []
 # JSON
 [[language]]
 name = "json"
-indent = { tab-width = 2, unit = "    " }
+indent = { tab-width = 2, unit = "  " }
 
 # TOML
 [[language]]

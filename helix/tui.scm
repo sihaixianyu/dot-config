@@ -6,7 +6,7 @@
   (list ":tui-prepare"
         ":set mouse false"
         (string-append
-         ":insert-output exec 2>/dev/null </dev/tty >/dev/tty 2>&1; "
+         ":insert-output exec </dev/tty >/dev/tty 2>&1; "
          "%reg{♢}; tty_state=$(stty -g) || exit 1; "
          "restore_tty() { "
          "stty \"$tty_state\"; "
@@ -15,7 +15,6 @@
          ;; Helix applies :set mouse only after the key sequence completes.
          "printf '\\033[?1000l\\033[?1002l\\033[?1003l\\033[?1015l\\033[?1006l\\033[?1004l\\033[?2004l'; "
          command "; :")
-        ":set mouse true"
         ":redraw"))
 
 (define lazygit
@@ -24,7 +23,7 @@
    (tui (string-append
          "if [ -z \"$IN_LAZYGIT\" ]; then "
          "IN_HELIX=1 GIT_EDITOR='env IN_LAZYGIT=1 hx' HX_CHOOSER=\"$dir/chosen\" "
-         "lazygit --override-config-file \"${HELIX_STEEL_CONFIG:-$HOME/.config/helix}/lazygit.yml\"; fi"))
+         "lazygit --override-config-file \"${HELIX_STEEL_CONFIG:-${XDG_CONFIG_HOME:-$HOME/.config}/helix}/lazygit.yml\"; fi"))
    (list ":reload-all" ":tui-finish")))
 
 (define yazi

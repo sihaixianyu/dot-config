@@ -1,20 +1,12 @@
-# Ghostty local backups
-ghostty/config.bak.*
-
-# Generic backup files
-*.bak.*
-*.orig
-*~
-
-# macOS
+# Mac
 .DS_Store
 
-# herdr: runtime state, not configuration
-herdr/session.json
-herdr/session-snapshots/
-herdr/*.log
-herdr/*.sock
-herdr/*.sock.*
-herdr/.plugins.lock
-herdr/plugins.json
-herdr/plugins/
+# WSL
+systemd/
+
+# Herdr
+herdr/*
+!herdr/config.toml
+
+# Antigravity
+antigravity/
