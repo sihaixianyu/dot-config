@@ -7,16 +7,7 @@ git:
   diffRenderers:
     - type: stdinFilter
       command: >-
-        delta --dark --paging=never --syntax-theme='TwoDark'
-        --width={{width}} --keep-plus-minus-markers --line-numbers
-        --line-numbers-left-style='#7f8b99' --line-numbers-right-style='#7f8b99'
-        --line-numbers-zero-style='#9aa5b4'
-        --line-numbers-minus-style='bold #ff5269' --line-numbers-plus-style='bold #6cc6a1'
-        --file-style='bold #87c3ff' --file-decoration-style='#7f8b99'
-        --hunk-header-style='line-number syntax' --hunk-header-line-number-style='bold #82d2ce'
-        --hunk-header-decoration-style='#7f8b99'
-        --minus-style='syntax #331720' --minus-emph-style='bold syntax #6b2335'
-        --plus-style='syntax #122b24' --plus-emph-style='bold syntax #1f5746'
+        sh -c 'exec sh "${XDG_CONFIG_HOME:-$HOME/.config}/lazygit/tokyo-night.sh" "$1"' sh {{width}}
 
 os:
   editInTerminal: true
