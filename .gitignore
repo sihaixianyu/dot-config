@@ -1,6 +1,10 @@
 # Mac
 .DS_Store
 
+# Local backups
+*.bak
+*.bak.*
+
 # WSL
 systemd/
 
@@ -10,3 +14,6 @@ herdr/*
 
 # Antigravity
 antigravity/
+
+# Zed
+/zed/

@@ -18,6 +18,9 @@ unfocused-split-opacity = 1
 font-family = "Maple Mono NF CN"
 font-size = 12
 
+# Keyboard (macOS only; ignored elsewhere) — needed for Helix Alt bindings
+macos-option-as-alt = true
+
 # Cursor
 cursor-style = underline
 cursor-color = "#00FFFF"

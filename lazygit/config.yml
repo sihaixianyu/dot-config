@@ -25,6 +25,13 @@ os:
   openDirInEditor: 'env IN_LAZYGIT=1 hx -- {{dir}}'
 
 gui:
+  sidePanelWidth: 0.25
+  sidePanels:
+    - [status]
+    - [files, worktrees]
+    - [branches, remotes, tags]
+    - [commits, reflog]
+    - [stash]
   nerdFontsVersion: '3'
   customIcons:
     filenames:
